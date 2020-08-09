@@ -12,3 +12,12 @@ npx cap copy
 npx cap open android
 
 ```
+
+# Libraray
+```
+// Build lib for changes
+npm run build
+
+// Create bundle
+npm pack
+```
