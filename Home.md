@@ -13,7 +13,7 @@ npx cap open android
 
 ```
 
-# Libraray
+# Library
 ```
 // Build lib for changes
 npm run build
