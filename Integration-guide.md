@@ -1,6 +1,12 @@
 This document explains integration lemma capacitor plugin in your capacitor application. It helps to monetise your app using lemma video ads.
 
 ## Install npm package
+### Add below lines in android projects settings.gradle
+```
+include ':lemmavideosdk'
+project(':lemmavideosdk').projectDir = new File('../node_modules/capacitor-lemmasdk/android/lemmavideosdk')
+
+```
 
 ## Code integration
 
