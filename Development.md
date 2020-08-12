@@ -1,0 +1,1 @@
+This plugin is created using https://capacitorjs.com/
