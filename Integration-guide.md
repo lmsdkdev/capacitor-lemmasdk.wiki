@@ -4,7 +4,7 @@ This document explains integration lemma capacitor plugin in your capacitor appl
 
 ## Code integration
 
-### initialize
+### Initialize
 ```
 LemmaSDK.initialize({});
 ```
@@ -34,6 +34,22 @@ LemmaSDK.showVideoAd(options)
 );
 ```
 
+### Remove video ad
+
+```
+LemmaSDK.removeVideoAd()
+.then(
+  async (value: any) => {
+    console.log(value);  // true
+    await Toast.show({
+      text: 'Showing Lemma Video Ad.'
+    })
+  },
+  (error: any) => {
+    console.error(error); // show error
+  }
+);
+```
 ### Listeners
 
 ```
