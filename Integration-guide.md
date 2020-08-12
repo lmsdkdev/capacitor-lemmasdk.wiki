@@ -58,12 +58,12 @@ LemmaSDK.removeVideoAd()
 ### Listeners
 
 ```
-// Subscibe Banner Event Listener
+// Subscibe ad event Event Listener
 LemmaSDK.addListener('onAdEvent', async (info: any) => {
   console.log('onAdEvent Ad. -> '+JSON.stringify(info));
 });
 
-// Subscibe Banner Event Listener
+// Subscibe error Event Listener
 LemmaSDK.addListener('onAdError', async (info: any) => {
   console.log('onAdError Ad. -> '+JSON.stringify(info));
 });
