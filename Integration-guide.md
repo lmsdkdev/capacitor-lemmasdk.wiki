@@ -1,7 +1,7 @@
 This document explains integration lemma capacitor plugin in your capacitor application. It helps to monetise your app using lemma video ads.
 
 
-### Sample app
+## Sample app
 ```
 cd capacitor-lemmasdk-demo
 
