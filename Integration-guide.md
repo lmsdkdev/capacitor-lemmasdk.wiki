@@ -31,7 +31,7 @@ Above command will create npm package with name like `capacitor-lemmasdk-0.0.1.t
 ## Install npm package
 ### Install capacitor-lemma plugin
 ```
-npm install <capacitor-lemmasdk-tgz>
+npm install <path_to_capacitor-lemmasdk-0.0.1.tgz>
 ```
 
 ### Add below lines in android projects settings.gradle
