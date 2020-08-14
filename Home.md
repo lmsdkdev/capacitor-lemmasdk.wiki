@@ -15,6 +15,10 @@ npx cap open android
 
 # Library
 ```
+
+//Build lib
+npm install
+
 // Build lib for changes
 npm run build
 
