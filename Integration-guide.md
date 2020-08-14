@@ -40,8 +40,8 @@ LemmaSDK.initialize({});
 
 ```
 const options: AdOptions = {
-  pubId: '1',
-  adUnitId: '3100',
+  pubId: '181',
+  adUnitId: '5034',
   height: 60,
   bottomMargin:64
 };
