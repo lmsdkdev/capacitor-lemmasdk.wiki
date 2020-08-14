@@ -3,11 +3,13 @@ Welcome to the capacitor-lemmasdk wiki!
 ```
 cd capacitor-lemmasdk-demo
 
-npm install
+npm install  ..path Of lib
 
 ionic build android
 
 npx cap copy
+
+npx cap update android
 
 npx cap open android
 
