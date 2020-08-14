@@ -21,6 +21,7 @@ Go to capacitor-lemmasdk from downloaded folder on terminal.
 ```
 cd capacitor-lemmasdk
 ```
+Run below commands in given order
 ```
 npm install
 npm run build
