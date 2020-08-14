@@ -16,10 +16,17 @@ npx cap update android
 npx cap open android
 ```
 
+## Create npm package
+```
+npm install
+npm run build
+npm pack
+```
+Above command will create npm package with name like `capacitor-lemmasdk-0.0.1.tgz`
 ## Install npm package
 ### Install capacitor-lemma plugin
 ```
-npm install <downloaded_capacitor-lemmasdk-tgz>
+npm install <capacitor-lemmasdk-tgz>
 ```
 
 ### Add below lines in android projects settings.gradle
