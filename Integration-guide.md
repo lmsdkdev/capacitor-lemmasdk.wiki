@@ -17,6 +17,10 @@ npx cap open android
 ```
 
 ## Create npm package
+Go to capacitor-lemmasdk from downloaded folder on terminal.
+```
+cd capacitor-lemmasdk
+```
 ```
 npm install
 npm run build
