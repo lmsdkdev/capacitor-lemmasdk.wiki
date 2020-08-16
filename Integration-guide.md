@@ -15,9 +15,7 @@ npx cap update android
 
 npx cap open android
 ```
-
-## capacitor-lemmasdk 
-  ## Create npm package
+## Create npm package
 Go to capacitor-lemmasdk from downloaded folder on terminal.
 ```
 cd capacitor-lemmasdk
